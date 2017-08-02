@@ -90,44 +90,44 @@ bare extension declared:
 
 ```yaml
 application:
-	root: "Hi."
-	
-	extensions:
-		acl:
+   root: "Hi."
+
+   extensions:
+      acl:
 ```
 
 Or, specify a default policy by treating the `acl` entry as an array:
 
 ```yaml
 application:
-	root: "Hi."
-	
-	extensions:
-		acl:
-			- never
+   root: "Hi."
+
+   extensions:
+      acl:
+       - never
 ```
 
 By specifying a singular `default` explicitly:
 
 ```yaml
 application:
-	root: "Hi."
-	
-	extensions:
-		acl:
-			default: never
+   root: "Hi."
+
+   extensions:
+      acl:
+         default: never
 ```
 
 Or, finally, by specifying the `policy`, which must be an array, explicitly:
 
 ```yaml
 application:
-	root: "Hi."
-	
-	extensions:
-		acl:
-			policy:
-				- never
+   root: "Hi."
+
+   extensions:
+      acl:
+         policy:
+          - never
 ```
 
 Use of `policy` and `default` may be combined, with the default appended to the given policy.
