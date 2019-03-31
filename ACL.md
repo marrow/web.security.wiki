@@ -12,8 +12,8 @@ Predicate-based security for your applications, extensions, and reusable compone
 	* `web.acl.predicate`
 
 1. [**Introduction**](#introduction)
-	2. [Operation](#operation)
-	3. [Predicates](#predicates)
+	1. [Operation](#operation)
+	2. [Predicates](#predicates)
 2. [**Usage**](#usage)
 	1. [Enabling the Extension](#enabling-the-extension)
 		1. [_Imperative Configuration_](#imperative-configuration)
